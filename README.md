@@ -1,8 +1,8 @@
 # Comet Catcher
 
-[![Comet Catcher](https://img.shields.io/badge/game-Comet%20Catcher-5ef2ff?style=flat-square)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![Offline](https://img.shields.io/badge/plays-offline-2ee6a8?style=flat-square)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![No build step](https://img.shields.io/badge/build-none-ffd23e?style=flat-square)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/bebek22-jpg/best-arcade-game-20261201-2000-entry/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/bebek22-jpg/best-arcade-game-20261201-2000-entry/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
 
 An original arcade game built for the [make.fun "Make the best arcade game" bounty](https://make.fun/bounty/best-arcade-game-20261201-2000).
 
